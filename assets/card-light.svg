@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="154" viewBox="0 0 840 154" role="img" aria-labelledby="card-title card-desc">
+  <title id="card-title">XYZ1024</title>
+  <desc id="card-desc">XYZ1024 — Languages and stack: Rust, Go, Python, TypeScript, C#, PyTorch, Transformers, CUDA, uv, Next.js, React, PostgreSQL, WinUI 3, Docker.</desc>
+
+  <defs>
+    <linearGradient id="top-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0969da"/>
+      <stop offset="55%" stop-color="#8250df"/>
+      <stop offset="100%" stop-color="#1a7f37"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; font-size: 12.5px; }
+    .panel { fill: #f6f8fa; stroke: #d0d7de; stroke-width: 1.2; }
+    .div { stroke: #d8dee4; stroke-width: 1; }
+    .t-id { fill: #1f2328; font-weight: 600; font-size: 13.5px; }
+    .t-sec { fill: #656d76; font-weight: 600; font-size: 11.5px; letter-spacing: 0.06em; }
+    .t-body { fill: #24292f; }
+    .t-muted { fill: #656d76; }
+    .c-blue { fill: #0969da; }
+    .c-purple { fill: #8250df; }
+    .c-green { fill: #1a7f37; }
+  </style>
+
+  <rect x="0.75" y="0.75" width="838.5" height="152.5" rx="8" class="panel"/>
+  <path d="M8 1.4 H832 A6.6 6.6 0 0 1 838.6 8 V3.4 H1.4 V8 A6.6 6.6 0 0 1 8 1.4 Z" fill="url(#top-bar)" opacity="0.85"/>
+
+  <g class="mono">
+    <text x="28" y="34" class="t-sec">NAME</text>
+    <text x="116" y="34" class="t-id">XYZ1024</text>
+    <text x="812" y="34" text-anchor="end" class="t-muted">iloveprc.com</text>
+
+    <line x1="28" y1="52" x2="812" y2="52" class="div"/>
+
+    <text x="28" y="80" class="t-sec">STACK</text>
+    <text x="116" y="80" class="c-blue">languages</text>
+    <text x="232" y="80" class="t-body">Rust · Go · Python · TypeScript · C#</text>
+
+    <text x="116" y="104" class="c-purple">ai &amp; vision</text>
+    <text x="232" y="104" class="t-body">PyTorch · Transformers · CUDA · uv</text>
+
+    <text x="116" y="128" class="c-green">app &amp; infra</text>
+    <text x="232" y="128" class="t-body">Next.js · React · PostgreSQL · WinUI 3 · Docker</text>
+  </g>
+</svg>
